@@ -39,7 +39,6 @@ See [docs/COPILOT_SETUP.md](docs/COPILOT_SETUP.md) for setup instructions.
 
 ## Projects
 
-- **Optimus** - Rails application template and pattern source
 - **Avails** - Central data repository
 - **SFA** - Video clip hosting and search
 - **Garden** - Static site generator

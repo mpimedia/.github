@@ -85,7 +85,6 @@ If multiple agents contribute to the same commit, include a `Co-Authored-By` lin
 MPI Media maintains multiple Ruby on Rails applications and supporting repositories:
 
 ### Applications
-- **Optimus** - Rails application template and pattern source
 - **Avails** - Central data repository
 - **SFA** - Video clip hosting and search
 - **Garden** - Static site generator
